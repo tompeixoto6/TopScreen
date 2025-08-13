@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" href="images/logo_v2.jpg">
+  <title>TopScreen — Movie Lovers SafePlace</title>
+  <meta name="description" content="TopScreen: recomendações personalizadas por género, época, humor, idioma e rating.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="ts-header">
+    <div class="ts-wrap ts-header-inner">
+      <a class="brand" href="#">
+        <img src="images/logo_nobackground.png" alt="TopScreen" class="brand-logo"/>
+      </a>
+      <nav class="nav">
+        <a href="#wizard" class="nav-link">Explorar</a>
+        <a href="#favoritos" class="nav-link">Favoritos</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ts-wrap">
+    <section class="hero">
+      <div class="badge">🍿 v1.2 — Wizard</div>
+      <h1>Descobre <em>filmes à tua medida</em></h1>
+      <p>Responde a 5 passos rápidos (ou carrega em “Surpreende-me”) e recebe 3–5 sugestões instantâneas — com trailers e favoritos.</p>
+      <a class="btn btn-primary" href="#wizard">Começar</a>
+    </section>
+
+    <!-- Wizard Section -->
+    <section id="wizard" class="panel wizard">
+      <div class="wizard-head">
+        <h2>Questionário</h2>
+        <div class="wizard-progress"><div class="bar" id="progress-bar" style="width:0%"></div></div>
+      </div>
+
+      <div class="wizard-grid">
+        <!-- Steps -->
+        <form id="wizard-form" class="wizard-steps" autocomplete="off">
+          <!-- Step 1: Genre -->
+          <div class="step active" data-step="1">
+            <h3>🎭 Qual o teu género favorito?</h3>
+            <div class="chips" data-name="genre">
+              <button type="button" class="chip">Ação</button>
+              <button type="button" class="chip">Comédia</button>
+              <button type="button" class="chip">Terror</button>
+              <button type="button" class="chip">Drama</button>
+              <button type="button" class="chip">Sci-Fi</button>
+              <button type="button" class="chip">Romance</button>
+              <button type="button" class="chip">Animação</button>
+              <button type="button" class="chip">Crime</button>
+              <button type="button" class="chip">Aventura</button>
+              <button type="button" class="chip outline" data-value="">Qualquer</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Epoch -->
+          <div class="step" data-step="2">
+            <h3>📅 Preferes filmes de que época?</h3>
+            <div class="chips" data-name="epoch">
+              <button type="button" class="chip">Anos 70</button>
+              <button type="button" class="chip">Anos 80</button>
+              <button type="button" class="chip">Anos 90</button>
+              <button type="button" class="chip">2000s</button>
+              <button type="button" class="chip">2010s</button>
+              <button type="button" class="chip">Recentes</button>
+              <button type="button" class="chip outline" data-value="">Qualquer</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Mood -->
+          <div class="step" data-step="3">
+            <h3>🎯 Que ambiente procuras?</h3>
+            <div class="chips" data-name="mood">
+              <button type="button" class="chip">Leve</button>
+              <button type="button" class="chip">Intenso</button>
+              <button type="button" class="chip">Reflexivo</button>
+              <button type="button" class="chip outline" data-value="">Qualquer</button>
+            </div>
+          </div>
+
+          <!-- Step 4: Language -->
+          <div class="step" data-step="4">
+            <h3>🌐 Idioma preferido?</h3>
+            <div class="chips" data-name="lang">
+              <button type="button" class="chip">English</button>
+              <button type="button" class="chip">Portuguese</button>
+              <button type="button" class="chip">Spanish</button>
+              <button type="button" class="chip">French</button>
+              <button type="button" class="chip">German</button>
+              <button type="button" class="chip">Japanese</button>
+              <button type="button" class="chip">Korean</button>
+              <button type="button" class="chip">Italian</button>
+              <button type="button" class="chip">Danish</button>
+              <button type="button" class="chip">Telugu</button>
+              <button type="button" class="chip outline" data-value="">Qualquer</button>
+            </div>
+          </div>
+
+          <!-- Step 5: Rating & Qty -->
+          <div class="step" data-step="5">
+            <h3>⭐ Preferências finais</h3>
+            <div class="row-gap">
+              <label class="inline">Rating mínimo
+                <select name="minRating">
+                  <option value="0">0</option>
+                  <option value="7">7</option>
+                  <option value="8">8</option>
+                  <option value="9">9</option>
+                </select>
+              </label>
+              <label class="inline">Quantidade
+                <select name="qty">
+                  <option>3</option>
+                  <option>5</option>
+                </select>
+              </label>
+              <label class="inline">Ordenar por
+                <select name="sortBy">
+                  <option value="score">Relevância</option>
+                  <option value="year_desc">Ano (↓)</option>
+                  <option value="rating_desc">Rating (↓)</option>
+                  <option value="title_asc">Título (A–Z)</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <div class="wizard-controls">
+            <button type="button" id="prev" class="btn">← Voltar</button>
+            <div class="spacer"></div>
+            <button type="button" id="surprise" class="btn">Surpreende-me</button>
+            <button type="button" id="next" class="btn btn-primary">Seguinte →</button>
+            <button type="submit" id="finish" class="btn btn-primary hidden">Ver recomendações</button>
+          </div>
+        </form>
+
+        <!-- Live Preview -->
+        <aside class="wizard-preview">
+          <h3>Pré-visualização</h3>
+          <p class="muted small">Vai atualizando conforme respondes. Mostramos as 3 melhores opções.</p>
+          <div id="preview" class="cards"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="panel" id="results-panel">
+      <div class="results-head">
+        <h2>Resultados</h2>
+        <div class="results-actions">
+          <button id="save-all" class="btn small">Guardar todos</button>
+          <button id="clear-all" class="btn small">Limpar resultados</button>
+        </div>
+      </div>
+      <div id="results" class="cards"></div>
+      <p class="muted small">Dica: passa o rato sobre um card para ver opções.</p>
+    </section>
+
+    <section class="panel" id="favoritos">
+      <h2>Favoritos</h2>
+      <div id="favs" class="cards"></div>
+    </section>
+
+    <section class="panel" id="sobre">
+      <h2>Sobre o TopScreen</h2>
+      <p>Projeto em evolução inspirado em quizzes de cinema — mas com mais personalização, vários resultados e favoritos. Envia feedback!</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="ts-wrap">
+      <p>© TopScreen — feito com ❤️.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

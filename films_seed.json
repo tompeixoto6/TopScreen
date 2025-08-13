@@ -1,0 +1,666 @@
+[
+  {
+    "Title":"The Shawshank Redemption",
+    "Genres":"Drama",
+    "Year":1994,
+    "Keywords":"prisão, amizade, esperança, clássico",
+    "Rating":10,
+    "Language":"English"
+  },
+  {
+    "Title":"The Godfather",
+    "Genres":"Crime, Drama",
+    "Year":1972,
+    "Keywords":"máfia, família, poder, clássico",
+    "Rating":10,
+    "Language":"English"
+  },
+  {
+    "Title":"The Dark Knight",
+    "Genres":"Action, Crime, Drama",
+    "Year":2008,
+    "Keywords":"super-herói, thriller, Gotham, Batman",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Inception",
+    "Genres":"Sci-Fi, Action, Thriller",
+    "Year":2010,
+    "Keywords":"sonhos, heist, mente, camadas",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Fight Club",
+    "Genres":"Drama, Thriller",
+    "Year":1999,
+    "Keywords":"subversivo, identidade, anti-consumo",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Forrest Gump",
+    "Genres":"Drama, Romance",
+    "Year":1994,
+    "Keywords":"vida, amor, história americana",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Pulp Fiction",
+    "Genres":"Crime, Drama",
+    "Year":1994,
+    "Keywords":"não linear, diálogo, tarantino",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Matrix",
+    "Genres":"Sci-Fi, Action",
+    "Year":1999,
+    "Keywords":"simulação, ciberpunk, filosofia",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Interstellar",
+    "Genres":"Sci-Fi, Adventure, Drama",
+    "Year":2014,
+    "Keywords":"espaço, tempo, família, buracos negros",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Parasite",
+    "Genres":"Thriller, Drama",
+    "Year":2019,
+    "Keywords":"classe social, sátira, Coreia do Sul",
+    "Rating":9,
+    "Language":"Korean"
+  },
+  {
+    "Title":"Spirited Away",
+    "Genres":"Animation, Fantasy, Adventure",
+    "Year":2001,
+    "Keywords":"Studio Ghibli, espíritos, coming-of-age",
+    "Rating":9,
+    "Language":"Japanese"
+  },
+  {
+    "Title":"City of God",
+    "Genres":"Crime, Drama",
+    "Year":2002,
+    "Keywords":"favela, Rio de Janeiro, violência",
+    "Rating":9,
+    "Language":"Portuguese"
+  },
+  {
+    "Title":"The Silence of the Lambs",
+    "Genres":"Thriller, Crime",
+    "Year":1991,
+    "Keywords":"serial killer, psicológico, tensão",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Se7en",
+    "Genres":"Thriller, Crime, Mystery",
+    "Year":1995,
+    "Keywords":"sete pecados, investigação, sombrio",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Green Mile",
+    "Genres":"Drama, Fantasy",
+    "Year":1999,
+    "Keywords":"prisão, milagres, empatia",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Gladiator",
+    "Genres":"Action, Drama",
+    "Year":2000,
+    "Keywords":"Roma, vingança, épico",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Whiplash",
+    "Genres":"Drama, Music",
+    "Year":2014,
+    "Keywords":"jazz, obsessão, mentor exigente",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"La La Land",
+    "Genres":"Romance, Musical, Drama",
+    "Year":2016,
+    "Keywords":"música, sonho, Los Angeles",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"The Social Network",
+    "Genres":"Drama, Biography",
+    "Year":2010,
+    "Keywords":"Facebook, startups, ambição",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Mad Max: Fury Road",
+    "Genres":"Action, Adventure, Sci-Fi",
+    "Year":2015,
+    "Keywords":"pós-apocalíptico, perseguição, deserto",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Grand Budapest Hotel",
+    "Genres":"Comedy, Drama",
+    "Year":2014,
+    "Keywords":"wes anderson, hotel, visual",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Her",
+    "Genres":"Romance, Sci-Fi, Drama",
+    "Year":2013,
+    "Keywords":"IA, amor, futuro próximo",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Arrival",
+    "Genres":"Sci-Fi, Drama, Mystery",
+    "Year":2016,
+    "Keywords":"linguagem, aliens, tempo",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"The Prestige",
+    "Genres":"Drama, Mystery, Sci-Fi",
+    "Year":2006,
+    "Keywords":"mágicos, rivalidade, reviravoltas",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Coco",
+    "Genres":"Animation, Family, Fantasy",
+    "Year":2017,
+    "Keywords":"família, música, México",
+    "Rating":8,
+    "Language":"Spanish"
+  },
+  {
+    "Title":"Your Name",
+    "Genres":"Animation, Romance, Fantasy",
+    "Year":2016,
+    "Keywords":"troca de corpos, destino, Japão",
+    "Rating":9,
+    "Language":"Japanese"
+  },
+  {
+    "Title":"The Intouchables",
+    "Genres":"Biography, Comedy, Drama",
+    "Year":2011,
+    "Keywords":"amizade, superação, França",
+    "Rating":9,
+    "Language":"French"
+  },
+  {
+    "Title":"Oldboy",
+    "Genres":"Thriller, Mystery, Action",
+    "Year":2003,
+    "Keywords":"vingança, Coreia do Sul, choque",
+    "Rating":9,
+    "Language":"Korean"
+  },
+  {
+    "Title":"Pan's Labyrinth",
+    "Genres":"Fantasy, War, Drama",
+    "Year":2006,
+    "Keywords":"conto de fadas sombrio, Espanha",
+    "Rating":9,
+    "Language":"Spanish"
+  },
+  {
+    "Title":"Amélie",
+    "Genres":"Romance, Comedy",
+    "Year":2001,
+    "Keywords":"Paris, capricho, destino",
+    "Rating":8,
+    "Language":"French"
+  },
+  {
+    "Title":"The Pianist",
+    "Genres":"Biography, Drama, War",
+    "Year":2002,
+    "Keywords":"Segunda Guerra, sobrevivência, música",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"12 Angry Men",
+    "Genres":"Drama",
+    "Year":1957,
+    "Keywords":"júri, tensão, diálogo",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Back to the Future",
+    "Genres":"Adventure, Sci-Fi, Comedy",
+    "Year":1985,
+    "Keywords":"viagem no tempo, década de 80",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Alien",
+    "Genres":"Sci-Fi, Horror",
+    "Year":1979,
+    "Keywords":"nave, criatura, suspense",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Aliens",
+    "Genres":"Sci-Fi, Action",
+    "Year":1986,
+    "Keywords":"marines, xenomorfo, intenso",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Blade Runner",
+    "Genres":"Sci-Fi, Thriller",
+    "Year":1982,
+    "Keywords":"replicantes, noir, futuro",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Blade Runner 2049",
+    "Genres":"Sci-Fi, Drama",
+    "Year":2017,
+    "Keywords":"identidade, futuro, visual",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Thing",
+    "Genres":"Horror, Sci-Fi",
+    "Year":1982,
+    "Keywords":"Antártida, paranoia, criatura",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Get Out",
+    "Genres":"Horror, Thriller",
+    "Year":2017,
+    "Keywords":"sátira social, tensão, mistério",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"A Quiet Place",
+    "Genres":"Horror, Sci-Fi",
+    "Year":2018,
+    "Keywords":"silêncio, família, monstros",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Midsommar",
+    "Genres":"Horror, Drama",
+    "Year":2019,
+    "Keywords":"culto, Suécia, diurno",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"The Conjuring",
+    "Genres":"Horror, Mystery",
+    "Year":2013,
+    "Keywords":"assombração, investigação, casal Warren",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Toy Story",
+    "Genres":"Animation, Adventure",
+    "Year":1995,
+    "Keywords":"amigos, infância, Pixar",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Finding Nemo",
+    "Genres":"Animation, Adventure",
+    "Year":2003,
+    "Keywords":"oceano, família, Pixar",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Up",
+    "Genres":"Animation, Adventure, Comedy",
+    "Year":2009,
+    "Keywords":"emoção, aventura, balões",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Inside Out",
+    "Genres":"Animation, Adventure, Comedy",
+    "Year":2015,
+    "Keywords":"emoções, família, crescimento",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Ratatouille",
+    "Genres":"Animation, Comedy, Family",
+    "Year":2007,
+    "Keywords":"cozinha, Paris, ambição",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Joker",
+    "Genres":"Crime, Drama, Thriller",
+    "Year":2019,
+    "Keywords":"origem, sociedade, perturbador",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Logan",
+    "Genres":"Action, Drama, Sci-Fi",
+    "Year":2017,
+    "Keywords":"super-herói, ocaso, violento",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"The Avengers",
+    "Genres":"Action, Adventure, Sci-Fi",
+    "Year":2012,
+    "Keywords":"Marvel, equipa, blockbuster",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Spider-Man: Into the Spider-Verse",
+    "Genres":"Animation, Action, Adventure",
+    "Year":2018,
+    "Keywords":"multiverso, super-herói, estilo",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Lord of the Rings: The Fellowship of the Ring",
+    "Genres":"Adventure, Fantasy",
+    "Year":2001,
+    "Keywords":"épico, jornada, Tolkien",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Lord of the Rings: The Two Towers",
+    "Genres":"Adventure, Fantasy",
+    "Year":2002,
+    "Keywords":"épico, batalha, amizade",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Lord of the Rings: The Return of the King",
+    "Genres":"Adventure, Fantasy",
+    "Year":2003,
+    "Keywords":"épico, conclusão, heróis",
+    "Rating":10,
+    "Language":"English"
+  },
+  {
+    "Title":"The Good, the Bad and the Ugly",
+    "Genres":"Western",
+    "Year":1966,
+    "Keywords":"faroeste, duelo, clássico",
+    "Rating":9,
+    "Language":"Italian"
+  },
+  {
+    "Title":"Once Upon a Time in the West",
+    "Genres":"Western",
+    "Year":1968,
+    "Keywords":"faroeste, vingança, épico",
+    "Rating":9,
+    "Language":"Italian"
+  },
+  {
+    "Title":"No Country for Old Men",
+    "Genres":"Crime, Thriller, Drama",
+    "Year":2007,
+    "Keywords":"caçada, destino, oeste moderno",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Departed",
+    "Genres":"Crime, Drama, Thriller",
+    "Year":2006,
+    "Keywords":"infiltrado, polícia, máfia",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Usual Suspects",
+    "Genres":"Crime, Mystery, Thriller",
+    "Year":1995,
+    "Keywords":"reviravolta, interrogatório, heist",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Goodfellas",
+    "Genres":"Crime, Biography, Drama",
+    "Year":1990,
+    "Keywords":"máfia, ascensão e queda",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Wolf of Wall Street",
+    "Genres":"Biography, Comedy, Crime",
+    "Year":2013,
+    "Keywords":"finanças, excessos, ascensão",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"The Truman Show",
+    "Genres":"Drama, Comedy",
+    "Year":1998,
+    "Keywords":"realidade, TV, controle",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Eternal Sunshine of the Spotless Mind",
+    "Genres":"Romance, Drama, Sci-Fi",
+    "Year":2004,
+    "Keywords":"memória, amor, não linear",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Before Sunrise",
+    "Genres":"Romance, Drama",
+    "Year":1995,
+    "Keywords":"conversa, viagem, conexão",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Pride & Prejudice",
+    "Genres":"Romance, Drama",
+    "Year":2005,
+    "Keywords":"clássico, costumes, relacionamento",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"The Notebook",
+    "Genres":"Romance, Drama",
+    "Year":2004,
+    "Keywords":"amor, destino, cartas",
+    "Rating":7,
+    "Language":"English"
+  },
+  {
+    "Title":"Casablanca",
+    "Genres":"Romance, Drama, War",
+    "Year":1942,
+    "Keywords":"clássico, guerra, sacrifício",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"The Lives of Others",
+    "Genres":"Drama, Thriller",
+    "Year":2006,
+    "Keywords":"vigilância, Alemanha Oriental",
+    "Rating":9,
+    "Language":"German"
+  },
+  {
+    "Title":"Cinema Paradiso",
+    "Genres":"Drama",
+    "Year":1988,
+    "Keywords":"cinema, nostalgia, Itália",
+    "Rating":9,
+    "Language":"Italian"
+  },
+  {
+    "Title":"The Hunt",
+    "Genres":"Drama, Thriller",
+    "Year":2012,
+    "Keywords":"acusação, comunidade, Dinamarca",
+    "Rating":9,
+    "Language":"Danish"
+  },
+  {
+    "Title":"Trainspotting",
+    "Genres":"Drama",
+    "Year":1996,
+    "Keywords":"Escócia, vício, amigos",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Snatch",
+    "Genres":"Crime, Comedy",
+    "Year":2000,
+    "Keywords":"heist, humor, ritmo",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"The Big Lebowski",
+    "Genres":"Comedy, Crime",
+    "Year":1998,
+    "Keywords":"culto, bowling, absurdo",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Monty Python and the Holy Grail",
+    "Genres":"Comedy, Adventure",
+    "Year":1975,
+    "Keywords":"paródia, cavaleiros, absurdo",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Hot Fuzz",
+    "Genres":"Action, Comedy",
+    "Year":2007,
+    "Keywords":"paródia, policial, ritmo",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Superbad",
+    "Genres":"Comedy",
+    "Year":2007,
+    "Keywords":"adolescente, festa, amizade",
+    "Rating":7,
+    "Language":"English"
+  },
+  {
+    "Title":"Mean Girls",
+    "Genres":"Comedy",
+    "Year":2004,
+    "Keywords":"escola, cliques, humor",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"The Incredibles",
+    "Genres":"Animation, Action, Family",
+    "Year":2004,
+    "Keywords":"super-heróis, família, Pixar",
+    "Rating":9,
+    "Language":"English"
+  },
+  {
+    "Title":"Shrek",
+    "Genres":"Animation, Comedy, Adventure",
+    "Year":2001,
+    "Keywords":"conto de fadas, sátira, ogre",
+    "Rating":8,
+    "Language":"English"
+  },
+  {
+    "Title":"Howl's Moving Castle",
+    "Genres":"Animation, Fantasy, Adventure",
+    "Year":2004,
+    "Keywords":"Ghibli, magia, guerra",
+    "Rating":8,
+    "Language":"Japanese"
+  },
+  {
+    "Title":"Princess Mononoke",
+    "Genres":"Animation, Fantasy, Adventure",
+    "Year":1997,
+    "Keywords":"Ghibli, natureza, épico",
+    "Rating":9,
+    "Language":"Japanese"
+  },
+  {
+    "Title":"The Handmaiden",
+    "Genres":"Thriller, Romance, Drama",
+    "Year":2016,
+    "Keywords":"Coreia, intriga, reviravolta",
+    "Rating":9,
+    "Language":"Korean"
+  },
+  {
+    "Title":"RRR",
+    "Genres":"Action, Drama",
+    "Year":2022,
+    "Keywords":"Índia, amizade, épico",
+    "Rating":8,
+    "Language":"Telugu"
+  }
+]

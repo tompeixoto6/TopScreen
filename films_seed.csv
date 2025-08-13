@@ -1,0 +1,84 @@
+Title,Genres,Year,Keywords,Rating,Language
+The Shawshank Redemption,Drama,1994,"prisão, amizade, esperança, clássico",10,English
+The Godfather,"Crime, Drama",1972,"máfia, família, poder, clássico",10,English
+The Dark Knight,"Action, Crime, Drama",2008,"super-herói, thriller, Gotham, Batman",9,English
+Inception,"Sci-Fi, Action, Thriller",2010,"sonhos, heist, mente, camadas",9,English
+Fight Club,"Drama, Thriller",1999,"subversivo, identidade, anti-consumo",9,English
+Forrest Gump,"Drama, Romance",1994,"vida, amor, história americana",9,English
+Pulp Fiction,"Crime, Drama",1994,"não linear, diálogo, tarantino",9,English
+The Matrix,"Sci-Fi, Action",1999,"simulação, ciberpunk, filosofia",9,English
+Interstellar,"Sci-Fi, Adventure, Drama",2014,"espaço, tempo, família, buracos negros",9,English
+Parasite,"Thriller, Drama",2019,"classe social, sátira, Coreia do Sul",9,Korean
+Spirited Away,"Animation, Fantasy, Adventure",2001,"Studio Ghibli, espíritos, coming-of-age",9,Japanese
+City of God,"Crime, Drama",2002,"favela, Rio de Janeiro, violência",9,Portuguese
+The Silence of the Lambs,"Thriller, Crime",1991,"serial killer, psicológico, tensão",9,English
+Se7en,"Thriller, Crime, Mystery",1995,"sete pecados, investigação, sombrio",9,English
+The Green Mile,"Drama, Fantasy",1999,"prisão, milagres, empatia",9,English
+Gladiator,"Action, Drama",2000,"Roma, vingança, épico",8,English
+Whiplash,"Drama, Music",2014,"jazz, obsessão, mentor exigente",9,English
+La La Land,"Romance, Musical, Drama",2016,"música, sonho, Los Angeles",8,English
+The Social Network,"Drama, Biography",2010,"Facebook, startups, ambição",8,English
+Mad Max: Fury Road,"Action, Adventure, Sci-Fi",2015,"pós-apocalíptico, perseguição, deserto",9,English
+The Grand Budapest Hotel,"Comedy, Drama",2014,"wes anderson, hotel, visual",8,English
+Her,"Romance, Sci-Fi, Drama",2013,"IA, amor, futuro próximo",8,English
+Arrival,"Sci-Fi, Drama, Mystery",2016,"linguagem, aliens, tempo",8,English
+The Prestige,"Drama, Mystery, Sci-Fi",2006,"mágicos, rivalidade, reviravoltas",9,English
+Coco,"Animation, Family, Fantasy",2017,"família, música, México",8,Spanish
+Your Name,"Animation, Romance, Fantasy",2016,"troca de corpos, destino, Japão",9,Japanese
+The Intouchables,"Biography, Comedy, Drama",2011,"amizade, superação, França",9,French
+Oldboy,"Thriller, Mystery, Action",2003,"vingança, Coreia do Sul, choque",9,Korean
+Pan's Labyrinth,"Fantasy, War, Drama",2006,"conto de fadas sombrio, Espanha",9,Spanish
+Amélie,"Romance, Comedy",2001,"Paris, capricho, destino",8,French
+The Pianist,"Biography, Drama, War",2002,"Segunda Guerra, sobrevivência, música",9,English
+12 Angry Men,Drama,1957,"júri, tensão, diálogo",9,English
+Back to the Future,"Adventure, Sci-Fi, Comedy",1985,"viagem no tempo, década de 80",9,English
+Alien,"Sci-Fi, Horror",1979,"nave, criatura, suspense",9,English
+Aliens,"Sci-Fi, Action",1986,"marines, xenomorfo, intenso",9,English
+Blade Runner,"Sci-Fi, Thriller",1982,"replicantes, noir, futuro",9,English
+Blade Runner 2049,"Sci-Fi, Drama",2017,"identidade, futuro, visual",9,English
+The Thing,"Horror, Sci-Fi",1982,"Antártida, paranoia, criatura",9,English
+Get Out,"Horror, Thriller",2017,"sátira social, tensão, mistério",8,English
+A Quiet Place,"Horror, Sci-Fi",2018,"silêncio, família, monstros",8,English
+Midsommar,"Horror, Drama",2019,"culto, Suécia, diurno",8,English
+The Conjuring,"Horror, Mystery",2013,"assombração, investigação, casal Warren",8,English
+Toy Story,"Animation, Adventure",1995,"amigos, infância, Pixar",9,English
+Finding Nemo,"Animation, Adventure",2003,"oceano, família, Pixar",8,English
+Up,"Animation, Adventure, Comedy",2009,"emoção, aventura, balões",8,English
+Inside Out,"Animation, Adventure, Comedy",2015,"emoções, família, crescimento",9,English
+Ratatouille,"Animation, Comedy, Family",2007,"cozinha, Paris, ambição",9,English
+Joker,"Crime, Drama, Thriller",2019,"origem, sociedade, perturbador",8,English
+Logan,"Action, Drama, Sci-Fi",2017,"super-herói, ocaso, violento",8,English
+The Avengers,"Action, Adventure, Sci-Fi",2012,"Marvel, equipa, blockbuster",8,English
+Spider-Man: Into the Spider-Verse,"Animation, Action, Adventure",2018,"multiverso, super-herói, estilo",9,English
+The Lord of the Rings: The Fellowship of the Ring,"Adventure, Fantasy",2001,"épico, jornada, Tolkien",9,English
+The Lord of the Rings: The Two Towers,"Adventure, Fantasy",2002,"épico, batalha, amizade",9,English
+The Lord of the Rings: The Return of the King,"Adventure, Fantasy",2003,"épico, conclusão, heróis",10,English
+"The Good, the Bad and the Ugly",Western,1966,"faroeste, duelo, clássico",9,Italian
+Once Upon a Time in the West,Western,1968,"faroeste, vingança, épico",9,Italian
+No Country for Old Men,"Crime, Thriller, Drama",2007,"caçada, destino, oeste moderno",9,English
+The Departed,"Crime, Drama, Thriller",2006,"infiltrado, polícia, máfia",9,English
+The Usual Suspects,"Crime, Mystery, Thriller",1995,"reviravolta, interrogatório, heist",9,English
+Goodfellas,"Crime, Biography, Drama",1990,"máfia, ascensão e queda",9,English
+The Wolf of Wall Street,"Biography, Comedy, Crime",2013,"finanças, excessos, ascensão",8,English
+The Truman Show,"Drama, Comedy",1998,"realidade, TV, controle",9,English
+Eternal Sunshine of the Spotless Mind,"Romance, Drama, Sci-Fi",2004,"memória, amor, não linear",9,English
+Before Sunrise,"Romance, Drama",1995,"conversa, viagem, conexão",8,English
+Pride & Prejudice,"Romance, Drama",2005,"clássico, costumes, relacionamento",8,English
+The Notebook,"Romance, Drama",2004,"amor, destino, cartas",7,English
+Casablanca,"Romance, Drama, War",1942,"clássico, guerra, sacrifício",9,English
+The Lives of Others,"Drama, Thriller",2006,"vigilância, Alemanha Oriental",9,German
+Cinema Paradiso,Drama,1988,"cinema, nostalgia, Itália",9,Italian
+The Hunt,"Drama, Thriller",2012,"acusação, comunidade, Dinamarca",9,Danish
+Trainspotting,Drama,1996,"Escócia, vício, amigos",8,English
+Snatch,"Crime, Comedy",2000,"heist, humor, ritmo",8,English
+The Big Lebowski,"Comedy, Crime",1998,"culto, bowling, absurdo",8,English
+Monty Python and the Holy Grail,"Comedy, Adventure",1975,"paródia, cavaleiros, absurdo",9,English
+Hot Fuzz,"Action, Comedy",2007,"paródia, policial, ritmo",8,English
+Superbad,Comedy,2007,"adolescente, festa, amizade",7,English
+Mean Girls,Comedy,2004,"escola, cliques, humor",8,English
+The Incredibles,"Animation, Action, Family",2004,"super-heróis, família, Pixar",9,English
+Shrek,"Animation, Comedy, Adventure",2001,"conto de fadas, sátira, ogre",8,English
+Howl's Moving Castle,"Animation, Fantasy, Adventure",2004,"Ghibli, magia, guerra",8,Japanese
+Princess Mononoke,"Animation, Fantasy, Adventure",1997,"Ghibli, natureza, épico",9,Japanese
+The Handmaiden,"Thriller, Romance, Drama",2016,"Coreia, intriga, reviravolta",9,Korean
+RRR,"Action, Drama",2022,"Índia, amizade, épico",8,Telugu
